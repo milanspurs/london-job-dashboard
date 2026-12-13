@@ -1,52 +1,52 @@
 {
  "last_run": {
-  "started": "2026-12-12T14:41:04+00:00",
-  "finished": "2026-12-12T14:42:59+00:00",
-  "duration_s": 114.9,
+  "started": "2026-12-13T06:22:19+00:00",
+  "finished": "2026-12-13T06:24:08+00:00",
+  "duration_s": 109.2,
   "bootstrap": false,
-  "raw_jobs": 11155,
-  "new_roles": 11,
-  "new_companies_queued": 14,
-  "new_employer_boards": 6,
+  "raw_jobs": 3576,
+  "new_roles": 37,
+  "new_companies_queued": 7,
+  "new_employer_boards": 1,
   "rejected": {
-   "location not London": 9253,
-   "not clearly entry-level": 913,
-   "title matches excluded pattern": 555,
-   "manager-level title": 178,
-   "text matches excluded pattern": 39,
-   "requires 4+ years": 12,
-   "requires 3+ years": 8,
-   "training provider": 3,
-   "requires 5+ years": 3,
-   "requires 10+ years": 3,
-   "requires 7+ years": 2,
-   "requires 6+ years": 1
+   "location not London": 2550,
+   "title matches excluded pattern": 559,
+   "not clearly entry-level": 168,
+   "manager-level title": 107,
+   "requires 4+ years": 11,
+   "training provider": 4,
+   "requires 10+ years": 4,
+   "requires 25+ years": 2,
+   "requires 3+ years": 2,
+   "requires 5+ years": 2,
+   "insight/spring week": 1,
+   "text matches excluded pattern": 1
   },
   "events": {
-   "deadline_later": 2,
-   "new": 11,
-   "fit_changed": 2,
-   "closed": 3,
-   "opened": 3,
-   "status_changed": 9
+   "status_changed": 1,
+   "opened": 6,
+   "deadline_earlier": 1,
+   "fit_changed": 1,
+   "new": 37,
+   "closed": 1
   },
   "alerts": {
    "configured": false,
-   "candidates": 8,
+   "candidates": 37,
    "drafted": 0,
    "errors": [
     "Gmail not configured — alerts selected but no drafts created"
    ],
-   "at": "2026-12-12T14:42:59+00:00"
+   "at": "2026-12-13T06:24:08+00:00"
   },
   "tracker": "not configured",
   "ai_calls": 0,
   "http_calls": {
    "api.adzuna.com": 6,
    "www.reed.co.uk": 56,
-   "boards-api.greenhouse.io": 56,
-   "api.lever.co": 21,
-   "api.ashbyhq.com": 39
+   "boards-api.greenhouse.io": 60,
+   "api.lever.co": 26,
+   "api.ashbyhq.com": 40
   },
   "sources": [
    {
@@ -55,10 +55,10 @@
     "ok": true,
     "calls": 6,
     "failures": 0,
-    "jobs_found": 82,
+    "jobs_found": 163,
     "errors": [],
-    "note": "126 calls this month; per query (returned/total): junior business analyst: 50/62; project analyst graduate: 9/9; operations analyst graduate: 20/20; transformation analyst graduate: 2/2; pmo analyst junior: 0/0; supply chain analyst graduate: 1/1",
-    "checked_at": "2026-12-12T14:41:05+00:00"
+    "note": "132 calls this month; per query (returned/total): technology consultant graduate: 50/64; digital consultant graduate: 39/39; product analyst junior: 20/20; graduate technology analyst: 7/7; graduate transport planner: 20/20; transport consultant graduate: 27/27",
+    "checked_at": "2026-12-13T06:22:19+00:00"
    },
    {
     "name": "Reed",
@@ -66,10 +66,10 @@
     "ok": true,
     "calls": 16,
     "failures": 0,
-    "jobs_found": 307,
+    "jobs_found": 464,
     "errors": [],
     "note": "",
-    "checked_at": "2026-12-12T14:41:18+00:00"
+    "checked_at": "2026-12-13T06:22:33+00:00"
    },
    {
     "name": "Employer board discovery",
@@ -77,10 +77,10 @@
     "ok": true,
     "calls": 12,
     "failures": 0,
-    "jobs_found": 6,
+    "jobs_found": 1,
     "errors": [],
-    "note": "6 new employer boards found; 21 employers queued",
-    "checked_at": "2026-12-12T14:41:33+00:00"
+    "note": "1 new employer boards found; 16 employers queued",
+    "checked_at": "2026-12-13T06:22:48+00:00"
    },
    {
     "name": "Employer ATS boards (Greenhouse/Lever/Ashby/SmartRecruiters)",
@@ -88,10 +88,10 @@
     "ok": true,
     "calls": 60,
     "failures": 0,
-    "jobs_found": 10766,
+    "jobs_found": 2949,
     "errors": [],
-    "note": "60 boards checked; 436 active boards in registry",
-    "checked_at": "2026-12-12T14:41:43+00:00"
+    "note": "60 boards checked; 437 active boards in registry",
+    "checked_at": "2026-12-13T06:23:01+00:00"
    },
    {
     "name": "Reed full-advert fetch & re-verification",
@@ -102,7 +102,7 @@
     "jobs_found": 0,
     "errors": [],
     "note": "",
-    "checked_at": "2026-12-12T14:42:12+00:00"
+    "checked_at": "2026-12-13T06:23:18+00:00"
    }
   ],
   "manual_sources": [
@@ -157,18 +157,12 @@
     "why": "Official programme site; annual cycle."
    }
   ],
-  "total_roles": 3643,
-  "companies": 1431,
-  "boards_active": 436
+  "total_roles": 3680,
+  "companies": 1433,
+  "boards_active": 437
  },
- "last_successful_search": "2026-12-12T14:42:59+00:00",
+ "last_successful_search": "2026-12-13T06:24:08+00:00",
  "history": [
-  {
-   "at": "2026-11-06T18:54:20+00:00",
-   "new": 0,
-   "raw": 2893,
-   "ok": true
-  },
   {
    "at": "2026-11-06T20:49:10+00:00",
    "new": 10,
@@ -881,6 +875,12 @@
    "at": "2026-12-12T14:42:59+00:00",
    "new": 11,
    "raw": 11155,
+   "ok": true
+  },
+  {
+   "at": "2026-12-13T06:24:08+00:00",
+   "new": 37,
+   "raw": 3576,
    "ok": true
   }
  ]
