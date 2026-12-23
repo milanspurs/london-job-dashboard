@@ -1,46 +1,49 @@
 {
  "last_run": {
-  "started": "2026-12-23T02:10:13+00:00",
-  "finished": "2026-12-23T02:12:07+00:00",
-  "duration_s": 114.6,
+  "started": "2026-12-23T11:22:45+00:00",
+  "finished": "2026-12-23T11:24:44+00:00",
+  "duration_s": 118.6,
   "bootstrap": false,
-  "raw_jobs": 3413,
-  "new_roles": 1,
+  "raw_jobs": 4426,
+  "new_roles": 0,
   "new_companies_queued": 0,
   "new_employer_boards": 0,
   "rejected": {
-   "location not London": 2715,
-   "title matches excluded pattern": 365,
-   "not clearly entry-level": 137,
-   "manager-level title": 62,
-   "requires 4+ years": 12,
-   "requires 10+ years": 4,
-   "requires 3+ years": 3,
-   "requires 5+ years": 1
+   "location not London": 3468,
+   "title matches excluded pattern": 494,
+   "not clearly entry-level": 253,
+   "manager-level title": 72,
+   "text matches excluded pattern": 28,
+   "requires 4+ years": 10,
+   "requires 3+ years": 5,
+   "requires 5+ years": 4,
+   "requires 7+ years": 3,
+   "requires 8+ years": 2,
+   "requires 10+ years": 2
   },
   "events": {
-   "status_changed": 1,
-   "new": 1,
+   "status_changed": 12,
+   "opened": 4,
    "closed": 1,
-   "deadline_later": 1
+   "deadline_later": 4
   },
   "alerts": {
    "configured": false,
-   "candidates": 4,
+   "candidates": 8,
    "drafted": 0,
    "errors": [
     "Gmail not configured — alerts selected but no drafts created"
    ],
-   "at": "2026-12-23T02:12:07+00:00"
+   "at": "2026-12-23T11:24:44+00:00"
   },
   "tracker": "not configured",
   "ai_calls": 0,
   "http_calls": {
    "api.adzuna.com": 6,
    "www.reed.co.uk": 56,
-   "boards-api.greenhouse.io": 55,
-   "api.lever.co": 23,
-   "api.ashbyhq.com": 39
+   "boards-api.greenhouse.io": 51,
+   "api.lever.co": 22,
+   "api.ashbyhq.com": 35
   },
   "sources": [
    {
@@ -49,10 +52,10 @@
     "ok": true,
     "calls": 6,
     "failures": 0,
-    "jobs_found": 9,
+    "jobs_found": 8,
     "errors": [],
-    "note": "312 calls this month; per query (returned/total): investment internship 2027: 4/4; data analytics summer internship: 0/0; data analytics internship 2027: 1/1; sustainability summer internship: 1/1; sustainability internship 2027: 2/2; energy summer internship: 1/1",
-    "checked_at": "2026-12-23T02:10:13+00:00"
+    "note": "318 calls this month; per query (returned/total): energy internship 2027: 1/1; insurance summer internship: 1/1; insurance internship 2027: 2/2; commercial summer internship: 0/0; commercial internship 2027: 2/2; operations summer internship: 2/2",
+    "checked_at": "2026-12-23T11:22:46+00:00"
    },
    {
     "name": "Reed",
@@ -60,10 +63,10 @@
     "ok": true,
     "calls": 16,
     "failures": 0,
-    "jobs_found": 205,
+    "jobs_found": 10,
     "errors": [],
     "note": "",
-    "checked_at": "2026-12-23T02:10:26+00:00"
+    "checked_at": "2026-12-23T11:22:59+00:00"
    },
    {
     "name": "Employer board discovery",
@@ -74,7 +77,7 @@
     "jobs_found": 0,
     "errors": [],
     "note": "0 new employer boards found; 0 employers queued",
-    "checked_at": "2026-12-23T02:10:42+00:00"
+    "checked_at": "2026-12-23T11:23:14+00:00"
    },
    {
     "name": "Employer ATS boards (Greenhouse/Lever/Ashby/SmartRecruiters)",
@@ -82,10 +85,10 @@
     "ok": true,
     "calls": 60,
     "failures": 0,
-    "jobs_found": 3199,
+    "jobs_found": 4408,
     "errors": [],
     "note": "60 boards checked; 464 active boards in registry",
-    "checked_at": "2026-12-23T02:11:04+00:00"
+    "checked_at": "2026-12-23T11:23:21+00:00"
    },
    {
     "name": "Reed full-advert fetch & re-verification",
@@ -96,7 +99,7 @@
     "jobs_found": 0,
     "errors": [],
     "note": "",
-    "checked_at": "2026-12-23T02:11:21+00:00"
+    "checked_at": "2026-12-23T11:23:53+00:00"
    }
   ],
   "manual_sources": [
@@ -155,14 +158,8 @@
   "companies": 1545,
   "boards_active": 464
  },
- "last_successful_search": "2026-12-23T02:12:07+00:00",
+ "last_successful_search": "2026-12-23T11:24:44+00:00",
  "history": [
-  {
-   "at": "2026-11-09T09:12:38+00:00",
-   "new": 0,
-   "raw": 8652,
-   "ok": true
-  },
   {
    "at": "2026-11-09T11:00:16+00:00",
    "new": 0,
@@ -875,6 +872,12 @@
    "at": "2026-12-23T02:12:07+00:00",
    "new": 1,
    "raw": 3413,
+   "ok": true
+  },
+  {
+   "at": "2026-12-23T11:24:44+00:00",
+   "new": 0,
+   "raw": 4426,
    "ok": true
   }
  ]
