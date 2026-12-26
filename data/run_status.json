@@ -1,50 +1,50 @@
 {
  "last_run": {
-  "started": "2026-12-26T12:51:27+00:00",
-  "finished": "2026-12-26T12:53:26+00:00",
-  "duration_s": 119.4,
+  "started": "2026-12-26T18:47:03+00:00",
+  "finished": "2026-12-26T18:48:56+00:00",
+  "duration_s": 113.0,
   "bootstrap": false,
-  "raw_jobs": 3347,
-  "new_roles": 2,
-  "new_companies_queued": 2,
-  "new_employer_boards": 1,
+  "raw_jobs": 3436,
+  "new_roles": 0,
+  "new_companies_queued": 0,
+  "new_employer_boards": 0,
   "rejected": {
-   "location not London": 2257,
-   "title matches excluded pattern": 597,
-   "not clearly entry-level": 162,
-   "manager-level title": 89,
-   "text matches excluded pattern": 39,
-   "training provider": 8,
-   "requires 3+ years": 8,
-   "requires 4+ years": 4,
-   "requires 5+ years": 2,
-   "requires 7+ years": 1,
-   "requires 15+ years": 1
+   "location not London": 2310,
+   "title matches excluded pattern": 588,
+   "not clearly entry-level": 185,
+   "manager-level title": 94,
+   "text matches excluded pattern": 16,
+   "requires 4+ years": 14,
+   "training provider": 9,
+   "requires 3+ years": 9,
+   "requires 5+ years": 8,
+   "requires 7+ years": 5,
+   "requires 10+ years": 3,
+   "requires 6+ years": 2
   },
   "events": {
-   "closed": 3,
-   "status_changed": 7,
-   "new": 2,
-   "deadline_found": 1,
-   "opened": 1
+   "opened": 2,
+   "deadline_earlier": 1,
+   "status_changed": 2,
+   "deadline_later": 1
   },
   "alerts": {
    "configured": false,
-   "candidates": 8,
+   "candidates": 9,
    "drafted": 0,
    "errors": [
     "Gmail not configured — alerts selected but no drafts created"
    ],
-   "at": "2026-12-26T12:53:26+00:00"
+   "at": "2026-12-26T18:48:56+00:00"
   },
   "tracker": "not configured",
   "ai_calls": 0,
   "http_calls": {
    "api.adzuna.com": 6,
    "www.reed.co.uk": 56,
-   "boards-api.greenhouse.io": 64,
-   "api.lever.co": 21,
-   "api.ashbyhq.com": 39
+   "boards-api.greenhouse.io": 67,
+   "api.lever.co": 23,
+   "api.ashbyhq.com": 38
   },
   "sources": [
    {
@@ -53,10 +53,10 @@
     "ok": true,
     "calls": 6,
     "failures": 0,
-    "jobs_found": 252,
+    "jobs_found": 162,
     "errors": [],
-    "note": "384 calls this month; per query (returned/total): graduate management consultant: 50/276; consulting analyst: 50/80; business advisory graduate: 50/65; graduate data analyst: 50/63; junior data analyst: 50/63; business intelligence analyst graduate: 2/2",
-    "checked_at": "2026-12-26T12:51:27+00:00"
+    "note": "390 calls this month; per query (returned/total): insight analyst graduate: 11/11; reporting analyst junior: 14/14; data analyst entry level: 50/63; graduate risk analyst: 20/20; junior risk analyst: 20/20; actuarial graduate: 47/47",
+    "checked_at": "2026-12-26T18:47:03+00:00"
    },
    {
     "name": "Reed",
@@ -64,10 +64,10 @@
     "ok": true,
     "calls": 16,
     "failures": 0,
-    "jobs_found": 716,
+    "jobs_found": 394,
     "errors": [],
     "note": "",
-    "checked_at": "2026-12-26T12:51:40+00:00"
+    "checked_at": "2026-12-26T18:47:17+00:00"
    },
    {
     "name": "Employer board discovery",
@@ -75,10 +75,10 @@
     "ok": true,
     "calls": 12,
     "failures": 0,
-    "jobs_found": 1,
+    "jobs_found": 0,
     "errors": [],
-    "note": "1 new employer boards found; 0 employers queued",
-    "checked_at": "2026-12-26T12:51:55+00:00"
+    "note": "0 new employer boards found; 0 employers queued",
+    "checked_at": "2026-12-26T18:47:32+00:00"
    },
    {
     "name": "Employer ATS boards (Greenhouse/Lever/Ashby/SmartRecruiters)",
@@ -86,10 +86,10 @@
     "ok": true,
     "calls": 60,
     "failures": 0,
-    "jobs_found": 2379,
+    "jobs_found": 2880,
     "errors": [],
     "note": "60 boards checked; 471 active boards in registry",
-    "checked_at": "2026-12-26T12:52:22+00:00"
+    "checked_at": "2026-12-26T18:47:46+00:00"
    },
    {
     "name": "Reed full-advert fetch & re-verification",
@@ -100,7 +100,7 @@
     "jobs_found": 0,
     "errors": [],
     "note": "",
-    "checked_at": "2026-12-26T12:52:39+00:00"
+    "checked_at": "2026-12-26T18:48:07+00:00"
    }
   ],
   "manual_sources": [
@@ -159,14 +159,8 @@
   "companies": 1587,
   "boards_active": 471
  },
- "last_successful_search": "2026-12-26T12:53:26+00:00",
+ "last_successful_search": "2026-12-26T18:48:56+00:00",
  "history": [
-  {
-   "at": "2026-11-11T01:53:57+00:00",
-   "new": 4,
-   "raw": 7477,
-   "ok": true
-  },
   {
    "at": "2026-11-11T09:17:27+00:00",
    "new": 8,
@@ -879,6 +873,12 @@
    "at": "2026-12-26T12:53:26+00:00",
    "new": 2,
    "raw": 3347,
+   "ok": true
+  },
+  {
+   "at": "2026-12-26T18:48:56+00:00",
+   "new": 0,
+   "raw": 3436,
    "ok": true
   }
  ]
