@@ -1,30 +1,28 @@
 {
  "last_run": {
-  "started": "2026-12-27T13:01:11+00:00",
-  "finished": "2026-12-27T13:03:33+00:00",
-  "duration_s": 142.3,
+  "started": "2026-12-27T18:48:52+00:00",
+  "finished": "2026-12-27T18:51:05+00:00",
+  "duration_s": 133.2,
   "bootstrap": false,
-  "raw_jobs": 3443,
+  "raw_jobs": 5604,
   "new_roles": 0,
   "new_companies_queued": 0,
   "new_employer_boards": 0,
   "rejected": {
-   "location not London": 2634,
-   "title matches excluded pattern": 433,
-   "not clearly entry-level": 162,
-   "manager-level title": 85,
-   "requires 4+ years": 10,
-   "requires 5+ years": 4,
+   "location not London": 4067,
+   "title matches excluded pattern": 675,
+   "not clearly entry-level": 452,
+   "manager-level title": 123,
+   "text matches excluded pattern": 58,
+   "requires 4+ years": 18,
+   "training provider": 7,
+   "requires 3+ years": 5,
    "requires 10+ years": 4,
-   "requires 3+ years": 2,
-   "insight/spring week": 1,
-   "text matches excluded pattern": 1
+   "requires 5+ years": 3,
+   "requires 7+ years": 3,
+   "requires 8+ years": 2
   },
-  "events": {
-   "closed": 2,
-   "status_changed": 19,
-   "deadline_earlier": 1
-  },
+  "events": {},
   "alerts": {
    "configured": false,
    "candidates": 8,
@@ -32,16 +30,16 @@
    "errors": [
     "Gmail not configured — alerts selected but no drafts created"
    ],
-   "at": "2026-12-27T13:03:33+00:00"
+   "at": "2026-12-27T18:51:05+00:00"
   },
   "tracker": "not configured",
   "ai_calls": 0,
   "http_calls": {
-   "api.adzuna.com": 11,
+   "api.adzuna.com": 6,
    "www.reed.co.uk": 56,
-   "boards-api.greenhouse.io": 71,
-   "api.lever.co": 26,
-   "api.ashbyhq.com": 39
+   "boards-api.greenhouse.io": 60,
+   "api.lever.co": 34,
+   "api.ashbyhq.com": 46
   },
   "sources": [
    {
@@ -50,10 +48,10 @@
     "ok": true,
     "calls": 6,
     "failures": 0,
-    "jobs_found": 56,
+    "jobs_found": 48,
     "errors": [],
-    "note": "408 calls this month; per query (returned/total): junior analyst fund: 1/1; fund accounting graduate: 12/12; graduate analyst bank: 10/10; graduate sustainability consultant: 33/33; esg analyst graduate: 0/0; junior esg analyst: 0/0",
-    "checked_at": "2026-12-27T13:01:11+00:00"
+    "note": "414 calls this month; per query (returned/total): environmental consultant graduate: 37/37; climate risk analyst: 0/0; sustainability analyst junior: 1/1; carbon analyst graduate: 0/0; energy analyst graduate: 5/5; junior energy analyst: 5/5",
+    "checked_at": "2026-12-27T18:48:52+00:00"
    },
    {
     "name": "Reed",
@@ -61,10 +59,10 @@
     "ok": true,
     "calls": 16,
     "failures": 0,
-    "jobs_found": 256,
+    "jobs_found": 432,
     "errors": [],
     "note": "",
-    "checked_at": "2026-12-27T13:01:55+00:00"
+    "checked_at": "2026-12-27T18:49:05+00:00"
    },
    {
     "name": "Employer board discovery",
@@ -75,7 +73,7 @@
     "jobs_found": 0,
     "errors": [],
     "note": "0 new employer boards found; 0 employers queued",
-    "checked_at": "2026-12-27T13:02:10+00:00"
+    "checked_at": "2026-12-27T18:49:23+00:00"
    },
    {
     "name": "Employer ATS boards (Greenhouse/Lever/Ashby/SmartRecruiters)",
@@ -83,10 +81,10 @@
     "ok": true,
     "calls": 60,
     "failures": 0,
-    "jobs_found": 3131,
+    "jobs_found": 5124,
     "errors": [],
     "note": "60 boards checked; 473 active boards in registry",
-    "checked_at": "2026-12-27T13:02:27+00:00"
+    "checked_at": "2026-12-27T18:49:39+00:00"
    },
    {
     "name": "Reed full-advert fetch & re-verification",
@@ -97,7 +95,7 @@
     "jobs_found": 0,
     "errors": [],
     "note": "",
-    "checked_at": "2026-12-27T13:02:47+00:00"
+    "checked_at": "2026-12-27T18:50:19+00:00"
    }
   ],
   "manual_sources": [
@@ -156,14 +154,8 @@
   "companies": 1591,
   "boards_active": 473
  },
- "last_successful_search": "2026-12-27T13:03:33+00:00",
+ "last_successful_search": "2026-12-27T18:51:05+00:00",
  "history": [
-  {
-   "at": "2026-11-12T09:44:50+00:00",
-   "new": 14,
-   "raw": 5195,
-   "ok": true
-  },
   {
    "at": "2026-11-12T18:13:45+00:00",
    "new": 4,
@@ -876,6 +868,12 @@
    "at": "2026-12-27T13:03:33+00:00",
    "new": 0,
    "raw": 3443,
+   "ok": true
+  },
+  {
+   "at": "2026-12-27T18:51:05+00:00",
+   "new": 0,
+   "raw": 5604,
    "ok": true
   }
  ]
