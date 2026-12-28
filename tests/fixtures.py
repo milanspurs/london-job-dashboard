@@ -52,7 +52,7 @@ def greenhouse_payload(include_intern=True):
         jobs.append({"id": 9002, "title": "Summer Analyst Internship 2027", "location": {"name": "London"},
                      "absolute_url": "https://boards.greenhouse.io/examplefirm/jobs/9002", "updated_at": "2026-10-01T00:00:00Z",
                      "content": "Penultimate-year students who will return to university after the internship. "
-                                "Deadline: 30 November 2026."})
+                                f"Deadline: {FAR.day} {FAR.strftime('%B %Y')}."})
     jobs.append({"id": 9003, "title": "Graduate Analyst", "location": {"name": "Paris, France"},
                  "absolute_url": "https://boards.greenhouse.io/examplefirm/jobs/9003", "content": "Paris office"})
     return {"jobs": jobs}
