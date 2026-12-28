@@ -194,6 +194,16 @@ async function gh(method, body){
     headers:{Authorization:`Bearer ${sync.token}`, Accept:"application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28"}, body: body ? JSON.stringify(body) : undefined});
   return r;
 }
+async function checkRepo(){
+  // GitHub answers 404 both for "no such repo" and "token can't see it", so say which settings to check.
+  const r = await fetch(`https://api.github.com/repos/${sync.repo}`, {cache:"no-store",
+    headers:{Authorization:`Bearer ${sync.token}`, Accept:"application/vnd.github+json"}});
+  if (r.status === 401) throw new Error("token invalid or expired — regenerate it");
+  if (r.status === 404) throw new Error(`can't see ${sync.repo} — check the repo name, and that the token's Repository access includes it`);
+  if (!r.ok) throw new Error(`GitHub ${r.status}`);
+  const j = await r.json();
+  if (j.permissions && j.permissions.push === false) throw new Error("token needs Contents: Read and write");
+}
 async function pullRemote(){
   const r = await gh("GET");
   if (r.status === 404) return {data:{roles:{}}, sha:null};
@@ -204,6 +214,7 @@ async function pullRemote(){
 async function syncNow(){
   if (!sync) { setSyncUI("local","Tracker: this device"); return; }
   setSyncUI("busy","Tracker: syncing…");
+  try { await checkRepo(); } catch(e) { setSyncUI("err","Tracker: " + e.message + " — saved on device"); return; }
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const {data, sha} = await pullRemote();
@@ -213,6 +224,7 @@ async function syncNow(){
       if (JSON.stringify(data.roles||{}) !== JSON.stringify(tracker.roles)) {
         const r = await gh("PUT", {message:"Update tracker", content:b64e(content), sha: sha || undefined});
         if (r.status === 409 || r.status === 422) continue; // someone else wrote first: re-pull and merge
+        if (r.status === 403 || r.status === 404) throw new Error("token needs Contents: Read and write on this repo");
         if (!r.ok) throw new Error(`GitHub ${r.status}`);
       }
       setSyncUI("ok","Tracker: synced " + new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"}));
@@ -437,7 +449,7 @@ function health(){
 $("#syncBtn").onclick = () => { $("#sRepo").value = sync ? sync.repo : ""; $("#sToken").value = ""; $("#sMsg").textContent = sync ? `Syncing with ${sync.repo}. Leave the token blank to keep the saved one.` : ""; $("#syncModal").classList.add("on"); };
 $("#sClose").onclick = () => $("#syncModal").classList.remove("on");
 $("#sSave").onclick = async () => {
-  const repo = $("#sRepo").value.trim(), token = $("#sToken").value.trim() || (sync && sync.token);
+  const repo = $("#sRepo").value.trim().replace(/^https?:\/\/github\.com\//i, "").replace(/\.git$|\/$/g, ""), token = $("#sToken").value.trim() || (sync && sync.token);
   if (!/^[\w.-]+\/[\w.-]+$/.test(repo) || !token) { $("#sMsg").textContent = "Enter owner/repo and a token."; return; }
   sync = {repo, token}; ls.set("jt.sync", sync); $("#sMsg").textContent = "Syncing…";
   await syncNow(); $("#sMsg").textContent = $("#syncText").textContent;
