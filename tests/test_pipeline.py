@@ -29,10 +29,14 @@ def job(title="Graduate Analyst", company="Acme", location="London", desc="", **
 class TestFilters(unittest.TestCase):
     def test_exclusions(self):
         for t in ["Recruitment Consultant", "Talent Acquisition Partner", "Senior Risk Analyst", "Software Engineer",
-                  "Restaurant Manager", "Call Centre Advisor", "Head of Strategy", "Estate Agent", "Recruiter"]:
+                  "Restaurant Manager", "Call Centre Advisor", "Head of Strategy", "Estate Agent", "Recruiter",
+                  "Graduate Executive Search Consultant", "Researcher - Executive Search Firm", "Candidate Engagement Executive",
+                  "Graduate Sponsorship Executive 2026", "Sales Development Representative", "Media Sales Apprentice",
+                  "Freelance Research Associate"]:
             self.assertIsNotNone(exclusion_reason(job(t)), t)
         for t in ["Graduate Risk Analyst", "Junior Data Analyst", "Summer Analyst", "Graduate Management Trainee",
-                  "Assistant Project Manager"]:
+                  "Assistant Project Manager", "2027 MUFG UK Summer Analyst Programme: Global Client Sales",
+                  "Sales Strategy Graduate", "Equity Research Internship 2027", "Research Associate - Investment Graduate Programme", "Graduate Waste and Resource Efficiency Consultant"]:
             self.assertIsNone(exclusion_reason(job(t)), t)
 
     def test_agency_advertised_analyst_kept(self):

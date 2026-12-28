@@ -226,6 +226,14 @@ EXCLUDE_TITLE_PATTERNS = [
     r"platform engineer", r"data engineer", r"cloud engineer", r"security engineer", r"infrastructure engineer",
     r"digital marketing", r"marketing (manager|executive|assistant|coordinator)", r"social media", r"\bseo\b",
     r"no experience (needed|required)\b.*\(ref", r"career change", r"fully funded training",
+    # executive search / candidate-side work is recruitment, whatever the title says
+    r"executive search", r"\bsearch (consultant|researcher|associate|intern)", r"executive research consultant",
+    r"candidate (engagement|attraction|manager|coordinator)", r"recruitm", r"talent (partner|coordinator|researcher)",
+    # sales-floor and cold-calling roles (bank sales & trading / sales strategy are kept)
+    r"sales development", r"business development (representative|executive|associate|consultant|intern)",
+    r"media sales", r"advertising sales", r"event sales", r"sales (support|account|specialist|coordinator)",
+    r"sponsorship (executive|sales)", r"lead generation", r"appointment setter", r"customer service",
+    r"travel consultant", r"\bfreelance\b", r"\btemporary\b", r"\btemp\b", r"\bprinciple\b",
     r"teacher", r"teaching assistant", r"nurse", r"care assistant", r"driver\b", r"warehouse",
     r"cleaner", r"security officer", r"receptionist",
 ]
