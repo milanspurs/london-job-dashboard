@@ -1,34 +1,31 @@
 {
  "last_run": {
-  "started": "2026-12-29T23:27:34+00:00",
-  "finished": "2026-12-29T23:29:26+00:00",
-  "duration_s": 112.2,
+  "started": "2026-12-30T06:01:53+00:00",
+  "finished": "2026-12-30T06:04:02+00:00",
+  "duration_s": 128.7,
   "bootstrap": false,
-  "raw_jobs": 5602,
-  "new_roles": 1,
-  "new_companies_queued": 1,
+  "raw_jobs": 2906,
+  "new_roles": 0,
+  "new_companies_queued": 0,
   "new_employer_boards": 0,
   "rejected": {
-   "location not London": 4698,
-   "title matches excluded pattern": 473,
-   "not clearly entry-level": 160,
-   "manager-level title": 118,
-   "text matches excluded pattern": 12,
-   "requires 5+ years": 10,
-   "training provider": 9,
-   "requires 3+ years": 9,
-   "requires 4+ years": 3,
-   "requires 7+ years": 3,
-   "requires 8+ years": 2,
-   "requires 10+ years": 1
+   "location not London": 2163,
+   "title matches excluded pattern": 464,
+   "not clearly entry-level": 102,
+   "manager-level title": 87,
+   "requires 3+ years": 5,
+   "requires 4+ years": 4,
+   "requires 5+ years": 4,
+   "training provider": 2,
+   "text matches excluded pattern": 2,
+   "requires 6+ years": 2,
+   "requires 7+ years": 2,
+   "requires 15+ years": 1
   },
   "events": {
-   "closed": 1,
-   "opened": 4,
-   "status_changed": 13,
-   "deadline_later": 1,
-   "deadline_earlier": 2,
-   "new": 1
+   "closed": 2,
+   "status_changed": 2,
+   "opened": 4
   },
   "alerts": {
    "configured": false,
@@ -37,16 +34,16 @@
    "errors": [
     "Gmail not configured — alerts selected but no drafts created"
    ],
-   "at": "2026-12-29T23:29:26+00:00"
+   "at": "2026-12-30T06:04:02+00:00"
   },
   "tracker": "not configured",
   "ai_calls": 0,
   "http_calls": {
-   "api.adzuna.com": 6,
+   "api.adzuna.com": 10,
    "www.reed.co.uk": 56,
-   "boards-api.greenhouse.io": 64,
-   "api.lever.co": 29,
-   "api.ashbyhq.com": 39
+   "boards-api.greenhouse.io": 68,
+   "api.lever.co": 22,
+   "api.ashbyhq.com": 40
   },
   "sources": [
    {
@@ -57,8 +54,8 @@
     "failures": 0,
     "jobs_found": 20,
     "errors": [],
-    "note": "474 calls this month; per query (returned/total): commercial summer internship: 1/1; commercial internship 2027: 1/1; operations summer internship: 1/1; operations internship 2027: 5/5; research summer internship: 4/4; research internship 2027: 8/8",
-    "checked_at": "2026-12-29T23:27:34+00:00"
+    "note": "480 calls this month; per query (returned/total): infrastructure summer internship: 0/0; infrastructure internship 2027: 3/3; technology summer internship: 2/2; technology internship 2027: 11/11; actuarial summer internship: 0/0; actuarial internship 2027: 4/4",
+    "checked_at": "2026-12-30T06:01:53+00:00"
    },
    {
     "name": "Reed",
@@ -66,10 +63,10 @@
     "ok": true,
     "calls": 16,
     "failures": 0,
-    "jobs_found": 564,
+    "jobs_found": 214,
     "errors": [],
     "note": "",
-    "checked_at": "2026-12-29T23:27:47+00:00"
+    "checked_at": "2026-12-30T06:02:23+00:00"
    },
    {
     "name": "Employer board discovery",
@@ -80,7 +77,7 @@
     "jobs_found": 0,
     "errors": [],
     "note": "0 new employer boards found; 0 employers queued",
-    "checked_at": "2026-12-29T23:28:03+00:00"
+    "checked_at": "2026-12-30T06:02:39+00:00"
    },
    {
     "name": "Employer ATS boards (Greenhouse/Lever/Ashby/SmartRecruiters)",
@@ -88,10 +85,10 @@
     "ok": true,
     "calls": 60,
     "failures": 0,
-    "jobs_found": 5018,
+    "jobs_found": 2672,
     "errors": [],
     "note": "60 boards checked; 480 active boards in registry",
-    "checked_at": "2026-12-29T23:28:16+00:00"
+    "checked_at": "2026-12-30T06:02:53+00:00"
    },
    {
     "name": "Reed full-advert fetch & re-verification",
@@ -102,7 +99,7 @@
     "jobs_found": 0,
     "errors": [],
     "note": "",
-    "checked_at": "2026-12-29T23:28:35+00:00"
+    "checked_at": "2026-12-30T06:03:11+00:00"
    }
   ],
   "manual_sources": [
@@ -161,14 +158,8 @@
   "companies": 1570,
   "boards_active": 480
  },
- "last_successful_search": "2026-12-29T23:29:26+00:00",
+ "last_successful_search": "2026-12-30T06:04:02+00:00",
  "history": [
-  {
-   "at": "2026-11-15T17:01:45+00:00",
-   "new": 3,
-   "raw": 5087,
-   "ok": true
-  },
   {
    "at": "2026-11-15T22:46:21+00:00",
    "new": 11,
@@ -881,6 +872,12 @@
    "at": "2026-12-29T23:29:26+00:00",
    "new": 1,
    "raw": 5602,
+   "ok": true
+  },
+  {
+   "at": "2026-12-30T06:04:02+00:00",
+   "new": 0,
+   "raw": 2906,
    "ok": true
   }
  ]
